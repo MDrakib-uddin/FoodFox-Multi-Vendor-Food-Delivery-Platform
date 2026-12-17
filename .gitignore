@@ -1,0 +1,36 @@
+# Excluded documentation source/compiled files
+*.pdf
+*.tex
+
+# Environment & secrets
+.env
+.env.*
+*.env
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+hs_err_pid*.log
+
+# Node.js & Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+food-delivery-platform/app/generated/
+
+# Flutter & Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+**/android/local.properties
+**/android/.gradle/
+**/android/.kotlin/
+**/ios/Flutter/.last_build_id
