@@ -1,6 +1,6 @@
-# 🦊 FoodFox — Multi-Role Food Delivery Platform
+# 🦊 FoodFox — Multi-Vendor Food Delivery Platform
 
-A full-stack, multi-role food ordering and delivery ecosystem built with **Next.js (App Router)**, **PostgreSQL + Prisma ORM**, and three dedicated **Flutter** client applications for **Customers**, **Sellers**, and **Delivery Riders**, paired with a **Super Admin Web Portal**.
+A full-stack, multi-vendor food ordering and delivery ecosystem built with **Next.js (App Router)**, **PostgreSQL + Prisma ORM**, and three dedicated **Flutter** client applications for **Customers**, **Sellers**, and **Delivery Riders**, paired with a **Super Admin Web Portal**.
 
 ---
 
@@ -138,7 +138,7 @@ Super Admin Web Portal ──┘                           ├─ JWT + Argon2 A
 ## 📁 Project Structure
 
 ```text
-Food-Fox/
+foodfox-multivendor/
 ├── food-delivery-platform/        # Next.js REST API + Super Admin Portal
 │   ├── app/
 │   │   ├── admin/                 # Admin dashboard, sellers, riders, restaurants, customers, orders
